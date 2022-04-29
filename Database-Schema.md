@@ -90,6 +90,8 @@
 <td>timestamp</td>
 <td>not null</td>
 </tr>
+</tbody>
+</table>
 
 ## Album
 <table role="table">
@@ -157,7 +159,7 @@
 <tr>
 <td>imageId</td>
 <td>integer</td>
-<td>nullable, foreign key</td>
+<td>not null, foreign key</td>
 </tr>
 <tr>
 <td>content</td>
