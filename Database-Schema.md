@@ -90,13 +90,6 @@
 <td>timestamp</td>
 <td>not null</td>
 </tr>
-<tr>
-<td>title</td>
-<td>string</td>
-<td>not null</td>
-</tr>
-</tbody>
-</table>
 
 ## Album
 <table role="table">
