@@ -1,1 +1,1 @@
-Home page
+e-flickr, a flickr clone, is a community website for users to post images, view other's images and interact with each other.
